@@ -1,0 +1,8 @@
+name: s1-test
+on:
+  workflow_dispatch:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo s1-test
